@@ -1,0 +1,209 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Heartland Horizon Services</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+font-family:'Poppins',sans-serif;
+background:#f8f9fa;
+margin:0;
+}
+
+.navbar{
+background:#111;
+}
+
+.navbar-brand{
+font-weight:700;
+font-size:22px;
+color:white !important;
+}
+
+.nav-link{
+color:#ddd !important;
+font-size:17px;
+margin-left:10px;
+}
+
+.nav-link:hover{
+color:#f9c74f !important;
+}
+
+.header{
+padding-top:120px;
+text-align:center;
+padding-bottom:40px;
+}
+
+.service-card{
+background:white;
+border-radius:10px;
+padding:30px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+height:100%;
+}
+
+.service-card:hover{
+transform:translateY(-10px);
+}
+
+.service-card h3{
+margin-top:15px;
+}
+
+.price{
+font-size:28px;
+font-weight:700;
+color:#f9c74f;
+margin:10px 0;
+}
+
+.book-btn{
+margin-top:15px;
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:60px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+
+<div class="container">
+
+<a class="navbar-brand" href="index.html">Heartland Horizon</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="index.html">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="gallery.html">Gallery</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="contact.html">Contact</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<div class="header">
+<h1>Our Photography Services</h1>
+<p>Professional photography packages designed for every special moment</p>
+</div>
+
+<div class="container">
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="service-card">
+<h3>Wedding Photography</h3>
+<p>Capture every beautiful moment of your special day with cinematic style photography.</p>
+<div class="price">&#8377 1200</div>
+<button class="btn btn-dark book-btn" onclick="bookService('Wedding Photography')">Book Now</button>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="service-card">
+<h3>Portrait Photography</h3>
+<p>Professional portraits for individuals, couples, and families in studio or outdoor settings.</p>
+<div class="price">&#8377 300</div>
+<button class="btn btn-dark book-btn" onclick="bookService('Portrait Photography')">Book Now</button>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="service-card">
+<h3>Travel Photography</h3>
+<p>Stunning landscape and travel photography capturing the beauty of every destination.</p>
+<div class="price">&#8377 800</div>
+<button class="btn btn-dark book-btn" onclick="bookService('Travel Photography')">Book Now</button>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="service-card">
+<h3>Event Photography</h3>
+<p>High quality coverage for corporate events, parties, and special occasions.</p>
+<div class="price">&#8377 500</div>
+<button class="btn btn-dark book-btn" onclick="bookService('Event Photography')">Book Now</button>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="service-card">
+<h3>Product Photography</h3>
+<p>Professional product photos designed for e-commerce stores and marketing campaigns.</p>
+<div class="price">&#8377 400</div>
+<button class="btn btn-dark book-btn" onclick="bookService('Product Photography')">Book Now</button>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="service-card">
+<h3>Drone Photography</h3>
+<p>Aerial photography that provides unique perspectives for landscapes and events.</p>
+<div class="price">&#8377 600</div>
+<button class="btn btn-dark book-btn" onclick="bookService('Drone Photography')">Book Now</button>
+</div>
+</div>
+
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Heartland Horizon Photography</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+
+function bookService(service){
+alert("You selected: " + service + ". Please contact us to confirm your booking.")
+}
+
+</script>
+
+</body>
+</html>
+```

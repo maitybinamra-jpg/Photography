@@ -1,0 +1,190 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Heartland Horizon</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+font-family:'Poppins',sans-serif;
+margin:0;
+padding:0;
+}
+
+.navbar{
+background:#111;
+}
+
+.navbar-brand{
+font-weight:700;
+font-size:22px;
+color:white !important;
+}
+
+.nav-link{
+color:#ddd !important;
+font-size:17px;
+margin-left:10px;
+}
+
+.nav-link:hover{
+color:#f9c74f !important;
+}
+
+.hero{
+height:100vh;
+background:url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee") center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+}
+
+.hero-content{
+background:rgba(0,0,0,0.5);
+padding:40px;
+border-radius:10px;
+}
+
+.hero h1{
+font-size:4rem;
+font-weight:700;
+}
+
+.hero p{
+font-size:1.3rem;
+margin:20px 0;
+}
+
+.explore-btn{
+padding:12px 30px;
+font-size:18px;
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:2.5rem;
+}
+
+.hero p{
+font-size:1rem;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+
+<div class="container">
+
+<a class="navbar-brand" href="#">Heartland Horizon</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="gallery.html" target="_blank" onclick="goGallery()">Gallery</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="servicess.html" target="_blank" onclick="goGallery()">Services</a>
+</li>
+
+
+<li class="nav-item">
+<a class="nav-link" href="contact.html" target="_blank" onclick="goContact()">Contact</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Heartland Horizon</h1>
+
+<p>Capturing life’s most beautiful moments through photography.</p>
+
+<button class="btn btn-warning explore-btn" onclick="goGallery()">
+Explore Our Work
+</button>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Heartland Horizon Photography</p>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+
+function goGallery(){
+window.location.href="gallery.html"
+}
+
+function goServices(){
+window.location.href="services.html"
+}
+
+function goContact(){
+window.location.href="contact.html"
+}
+
+document.addEventListener("DOMContentLoaded",function(){
+
+let btn=document.querySelector(".explore-btn")
+
+btn.addEventListener("mouseover",function(){
+btn.style.transform="scale(1.1)"
+})
+
+btn.addEventListener("mouseout",function(){
+btn.style.transform="scale(1)"
+})
+
+})
+
+</script>
+
+</body>
+</html>
+```
